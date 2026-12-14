@@ -14,3 +14,5 @@
 - [Практическая работа № 7](./practice-07/README.md)
 - [Практическая работа № 8](./practice-08/README.md)
 - [Практическая работа № 9](./practice-09/README.md)
+
+https://kotoedd-dev.github.io/tip-js-practices3/
