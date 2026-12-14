@@ -8,5 +8,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: 'tip-js-practices3', // Замените на точное имя вашего репозитория
+  base: '/tip-js-practices3/', // Замените на точное имя вашего репозитория
 })
