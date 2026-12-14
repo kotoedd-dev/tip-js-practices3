@@ -33,7 +33,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./ИМЯ-ПАПКИ/dist
+          path: ./practice-07/dist
 
   deploy:
     environment:
